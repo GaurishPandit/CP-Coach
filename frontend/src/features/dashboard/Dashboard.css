@@ -1,0 +1,120 @@
+.dashboard-root {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.dashboard-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dashboard-title {
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.dashboard-subtitle {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.sync-btn {
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+/* 6-column stat grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.25rem;
+}
+
+.stat-skeleton {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.chart-skeleton {
+  padding: 1.5rem;
+}
+
+/* Two equal-width chart columns */
+.dashboard-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .dashboard-two-col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* No-handle state */
+.dashboard-no-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+/* Weak/Strong Topic Chips */
+.weak-topic-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.weak-topic-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  background: rgba(239, 68, 68, 0.06);
+  border: 1px solid rgba(239, 68, 68, 0.12);
+  border-radius: var(--border-radius-md);
+  padding: 0.75rem 1rem;
+  min-width: 150px;
+  flex: 1;
+  max-width: 220px;
+  transition: border-color var(--transition-fast);
+}
+
+.weak-topic-chip:hover {
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.weak-topic-chip.strong {
+  background: rgba(16, 185, 129, 0.06);
+  border-color: rgba(16, 185, 129, 0.12);
+}
+
+.weak-topic-chip.strong:hover {
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.chip-tag {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.chip-rate {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.chip-attempts {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}

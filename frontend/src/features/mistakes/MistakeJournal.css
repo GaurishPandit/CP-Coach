@@ -1,0 +1,143 @@
+.mistake-journal-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Logging form layout */
+.logging-form-panel {
+  border-color: rgba(0, 210, 255, 0.15);
+}
+
+.mistake-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .mistake-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.text-area-input {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Stats header summary */
+.stats-header-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Filters toolbar */
+.category-filter {
+  min-width: 260px;
+  background: var(--bg-secondary);
+}
+
+/* Feed lists */
+.mistakes-feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mistake-feed-card {
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.mistake-feed-card:hover {
+  border-color: var(--glass-border-hover);
+}
+
+.problem-title-link {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.category-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(167, 139, 250, 0.1);
+  color: var(--color-secondary);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+.difficulty-tag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-secondary);
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+}
+
+.time-tag {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.confidence-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.stars-indicator {
+  font-size: 0.95rem;
+  color: var(--color-warning);
+  letter-spacing: 2px;
+}
+
+.delete-log-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-danger);
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  text-decoration: underline;
+  padding: 2px;
+  transition: color var(--transition-fast);
+}
+
+.delete-log-btn:hover {
+  color: #ff3b3b;
+}
+
+/* Notes block */
+.mistake-notes-block {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 3px solid var(--glass-border);
+  border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
+}
+
+.mistake-notes-block strong {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+.mistake-notes-block p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,356 @@
+.revision-planner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+/* Header */
+.rp-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Summary row */
+.rp-summary-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.25rem;
+}
+
+.rp-stat-tile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+}
+
+.rp-import-tile {
+  align-items: flex-start;
+}
+
+.rp-stat-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.rp-stat-val {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.rp-stat-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 0.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Tab badge */
+.tab-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  color: #000;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  margin-left: 5px;
+}
+
+/* Add card form */
+.add-card-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 1rem;
+  align-items: end;
+}
+
+@media (max-width: 600px) {
+  .add-card-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Review Cards */
+.review-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.review-intro {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: -0.25rem;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  border-left: 3px solid rgba(0, 210, 255, 0.3);
+}
+
+.review-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.review-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
+}
+
+.review-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  transition: color var(--transition-fast);
+}
+
+.review-card-title:hover {
+  color: var(--color-primary);
+}
+
+.review-card-badges {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.badge-rating {
+  font-size: 0.78rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-secondary);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid var(--glass-border);
+}
+
+.badge-priority {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.badge-overdue {
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: rgba(239, 68, 68, 0.1);
+  color: var(--color-danger);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+.review-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.review-card-sm2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.sm2-stat {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono, monospace);
+}
+
+/* Reveal button */
+.reveal-btn {
+  align-self: flex-start;
+}
+
+/* Quality grading */
+.quality-grid {
+  overflow: hidden;
+}
+
+.quality-prompt {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.85rem;
+}
+
+.quality-buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .quality-buttons {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.quality-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.65rem 0.5rem;
+  border: 1px solid var(--btn-color, rgba(255,255,255,0.1));
+  border-radius: var(--border-radius-sm);
+  background: color-mix(in srgb, var(--btn-color, transparent) 8%, transparent);
+  color: var(--btn-color, var(--text-primary));
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-family: var(--font-sans);
+}
+
+.quality-btn:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--btn-color, transparent) 18%, transparent);
+  transform: translateY(-2px);
+}
+
+.quality-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.quality-score {
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.quality-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* All Cards Table */
+.all-cards-table-wrap {
+  overflow-x: auto;
+}
+
+.all-cards-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.all-cards-table th {
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--glass-border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.all-cards-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.all-cards-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.all-cards-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.015);
+}
+
+.problem-link {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color var(--transition-fast);
+  white-space: normal;
+  max-width: 280px;
+  display: inline-block;
+}
+
+.problem-link:hover {
+  color: var(--color-primary);
+}
+
+/* Practice Queue */
+.weak-topics-banner {
+  padding: 1rem 1.25rem;
+  border-color: rgba(167, 139, 250, 0.15);
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.practice-problem-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  text-decoration: none;
+  padding: 1.25rem;
+}
+
+.practice-problem-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.practice-problem-id {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  font-family: var(--font-mono, monospace);
+}
+
+.practice-rating {
+  font-size: 0.82rem;
+  color: var(--color-warning);
+  font-weight: 600;
+}
+
+.practice-problem-name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.tag-chip-accent {
+  background: rgba(167, 139, 250, 0.1);
+  color: var(--color-secondary);
+  border-color: rgba(167, 139, 250, 0.15);
+}
