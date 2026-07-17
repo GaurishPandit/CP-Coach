@@ -1,99 +1,96 @@
-# 🚀 CP Coach
+# 🚀 CP Coach – AI Powered Competitive Programming Companion
 
-> **AI-Powered Competitive Programming Companion**
+CP Coach is a full-stack **MERN** application designed to help competitive programmers improve consistently through intelligent practice and performance analysis. It integrates the **Codeforces API** and **Google Gemini AI** to provide personalized insights, contest analysis, revision planning, mistake tracking, and AI-assisted learning without revealing full solutions.
 
-CP Coach is a full-stack MERN application that helps competitive programmers improve through personalized analytics, contest upsolving, spaced-repetition revision, mistake tracking, and AI-powered learning assistance. It integrates with the Codeforces API and Gemini AI to provide actionable insights without revealing complete solutions.
+---
+
+## 🌐 Live Demo
+
+**Frontend:** https://cp-coach-frontend-ebon.vercel.app
+
+**Backend API:** https://cp-coach-api.onrender.com/api/health
 
 ---
 
 ## ✨ Features
 
-### 📊 Dashboard
+### 📊 Personalized Dashboard
+- View Codeforces profile statistics
+- Rating history and progress tracking
+- Topic-wise performance analysis
+- Recent activity overview
+- Personalized learning insights
 
-* User profile and Codeforces statistics
-* Rating progression
-* Problem-solving analytics
-* Topic-wise performance
-* Recent activity
-* Personalized insights
+### 🏆 Contest Analysis
+- Analyze previous Codeforces contests
+- View solved and unsolved problems
+- Get recommended upsolve order
+- Discover similar practice problems
 
-### 🏆 Contest Helper
-
-* Analyze past Codeforces contests
-* Identify solved and unsolved problems
-* Recommended upsolve order
-* Similar practice problem recommendations
-
-### 📚 Revision Planner
-
-* Spaced repetition (SM-2 algorithm)
-* Daily revision queue
-* Topic-based revision scheduling
-* Revision history tracking
+### 📚 Smart Revision Planner
+- Uses the **SM-2 spaced repetition algorithm**
+- Daily revision queue
+- Topic-based revision scheduling
+- Revision history tracking
 
 ### 📝 Mistake Journal
-
-* Record mistakes for every problem
-* Categorize common errors
-* Personal notes
-* Confidence tracking
-* Learning history
+- Record mistakes for solved problems
+- Categorize common errors
+- Maintain personal notes
+- Confidence level tracking
+- Learning history
 
 ### 🤖 AI Coach
+Powered by **Google Gemini AI**
 
-Powered by Gemini AI
-
-* Editorial simplification
-* Progressive hints
-* Weakness analysis
-* Personalized learning roadmap
-* Practice recommendations
+- Progressive hints
+- Editorial simplification
+- Weakness analysis
+- Personalized learning roadmap
+- Practice recommendations
 
 ### 📈 Analytics
-
-* Rating trends
-* Topic mastery
-* Difficulty distribution
-* Practice consistency
-* Contest performance
-* Weak topic detection
+- Rating trends
+- Topic mastery
+- Difficulty distribution
+- Practice consistency
+- Contest performance analysis
+- Weak topic detection
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-
-* React
-* Vite
-* CSS Modules / Plain CSS
-* React Router
-* React Query
-* Axios
-* Recharts
-* Framer Motion
+- React
+- Vite
+- React Router
+- React Query
+- Axios
+- Recharts
+- Framer Motion
+- CSS Modules / CSS
 
 ### Backend
-
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
-* JWT Authentication
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
 
 ### APIs
-
-* Codeforces API
-* Gemini AI API
+- Codeforces API
+- Google Gemini AI API
 
 ---
 
 ## 📂 Project Structure
 
 ```text
-CP Coach/
-├── frontend/
-├── backend/
+CP-Coach/
+│
+├── frontend/          # React frontend
+├── backend/           # Express backend
 └── README.md
 ```
 
@@ -101,60 +98,103 @@ CP Coach/
 
 ## 🚀 Getting Started
 
-### Clone the repository
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/CP-Coach.git
+git clone https://github.com/GaurishPandit/CP-Coach.git
 cd CP-Coach
 ```
 
-### Backend
+### 2. Install dependencies
+
+#### Backend
 
 ```bash
 cd backend
 npm install
+```
+
+#### Frontend
+
+```bash
+cd ../frontend
+npm install
+```
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file inside the **backend** directory.
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+GEMINI_API_KEY=your_gemini_api_key
+CLIENT_URL=http://localhost:5173
+```
+
+---
+
+## ▶️ Run the Project
+
+### Start Backend
+
+```bash
+cd backend
 npm run dev
 ```
 
-### Frontend
+### Start Frontend
 
 ```bash
 cd frontend
-npm install
 npm run dev
 ```
 
----
+The application will be available at:
 
-## 🔑 Environment Variables
-
-Create a `.env` file inside the backend directory.
-
-```env
-PORT=
-MONGO_URI=
-JWT_SECRET=
-GEMINI_API_KEY=
+```
+Frontend: http://localhost:5173
+Backend:  http://localhost:5000
 ```
 
 ---
 
-## 🎯 Project Goals
+## 📌 Key Highlights
 
-* Help programmers revise efficiently.
-* Improve contest performance.
-* Build consistent problem-solving habits.
-* Provide AI-assisted learning without spoiling solutions.
-* Visualize progress through meaningful analytics.
+- Secure JWT-based authentication
+- Codeforces API integration
+- Google Gemini AI integration
+- Personalized analytics dashboard
+- Contest upsolving recommendations
+- Spaced repetition revision planner
+- Mistake tracking system
+- Responsive modern UI
+- Full-stack MERN architecture
+
+---
+
+## 🎯 Future Improvements
+
+- Multi-platform support (CodeChef, LeetCode, AtCoder)
+- Contest calendar integration
+- Daily challenge generator
+- Friend leaderboard
+- Dark/Light theme toggle
+- AI-generated revision quizzes
 
 ---
 
 ## 🤝 Contributing
 
-Contributions, suggestions, and feature requests are welcome. Feel free to open an issue or submit a pull request.
+Contributions, issues, and feature requests are welcome.
+
+Feel free to fork the repository and submit a pull request.
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License.
+This project is licensed under the **MIT License**.
